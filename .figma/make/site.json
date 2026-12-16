@@ -1,1 +1,10 @@
-{}
+{
+  "description": "A scorpion-themed web experience for exploring fascinating facts, habitats, and species, helping curious visitors learn about these remarkable arachnids.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
